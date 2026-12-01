@@ -1,0 +1,257 @@
+[
+  {
+    "id": "cl-101",
+    "title": "প্রিমিয়াম কটন টি-শার্ট",
+    "price": 650,
+    "discountPrice": 520,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "১০০% কমবড কটন ফেব্রিকে তৈরি আরামদায়ক টি-শার্ট। নিয়মিত ব্যবহারের জন্য উপযোগী।",
+    "stock": 20,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Black", "Navy", "Olive"]
+  },
+  {
+    "id": "cl-102",
+    "title": "ক্লাসিক পোলো শার্ট",
+    "price": 890,
+    "discountPrice": 720,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1622470953794-aa9c70b0fb9d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "সফট কটন পোলো শার্ট। ক্যাজুয়াল ও সেমি-ফর্মাল দুই জায়গাতেই পরার উপযোগী।",
+    "stock": 15,
+    "sizes": ["M", "L", "XL", "XXL"],
+    "colors": ["White", "Black", "Maroon"]
+  },
+  {
+    "id": "cl-103",
+    "title": "স্লিম ফিট ডেনিম জিন্স",
+    "price": 1450,
+    "discountPrice": 1190,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "স্ট্রেচড ডেনিম ফেব্রিকের স্লিম ফিট জিন্স। আরামদায়ক এবং স্টাইলিশ।",
+    "stock": 25,
+    "sizes": ["28", "30", "32", "34", "36"],
+    "colors": ["Blue", "Black", "Grey"]
+  },
+  {
+    "id": "cl-104",
+    "title": "হুডি সোয়েটশার্ট",
+    "price": 1250,
+    "discountPrice": 999,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3b2?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "সফট ফ্লিস লাইনিংযুক্ত হুডি। শীতকালীন ব্যবহারে পারফেক্ট।",
+    "stock": 18,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Grey", "Black", "Navy"]
+  },
+  {
+    "id": "cl-105",
+    "title": "ক্যাজুয়াল কটন প্যান্ট",
+    "price": 980,
+    "discountPrice": 790,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "লাইটওয়েট কটন ফেব্রিকের আরামদায়ক প্যান্ট। দৈনন্দিন ব্যবহারে চমৎকার।",
+    "stock": 22,
+    "sizes": ["30", "32", "34", "36"],
+    "colors": ["Beige", "Olive", "Khaki"]
+  },
+  {
+    "id": "cl-106",
+    "title": "প্রিমিয়াম চেক শার্ট",
+    "price": 1150,
+    "discountPrice": 920,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "১০০% কটন চেক শার্ট। অফিস ও ক্যাজুয়াল দুই ক্ষেত্রেই ব্যবহারযোগ্য।",
+    "stock": 14,
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Blue", "Red", "Green"]
+  },
+  {
+    "id": "cl-107",
+    "title": "ওভারসাইজড টি-শার্ট",
+    "price": 750,
+    "discountPrice": 599,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "ট্রেন্ডি ওভারসাইজড ফিটের সফট কটন টি-শার্ট। আরাম ও স্টাইল একসাথে।",
+    "stock": 30,
+    "sizes": ["M", "L", "XL", "XXL"],
+    "colors": ["White", "Black", "Beige"]
+  },
+  {
+    "id": "cl-108",
+    "title": "কম্বো জ্যাকেট",
+    "price": 1890,
+    "discountPrice": 1499,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "ওয়াটার রেজিস্ট্যান্ট কম্বো জ্যাকেট। ঠান্ডা আবহাওয়ায় আদর্শ।",
+    "stock": 12,
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Black", "Olive", "Navy"]
+  },
+  {
+    "id": "cl-109",
+    "title": "স্ট্রেচড চিনো প্যান্ট",
+    "price": 1350,
+    "discountPrice": 1090,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "স্ট্রেচড ফেব্রিকের চিনো প্যান্ট। স্মার্ট ক্যাজুয়াল লুকের জন্য পারফেক্ট।",
+    "stock": 16,
+    "sizes": ["30", "32", "34", "36"],
+    "colors": ["Navy", "Beige", "Grey"]
+  },
+  {
+    "id": "cl-110",
+    "title": "রাউন্ড নেক সোয়েটশার্ট",
+    "price": 1100,
+    "discountPrice": 880,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3b2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "সফট কটন ব্লেন্ড সোয়েটশার্ট। শীত ও শরৎকালে আরামদায়ক।",
+    "stock": 20,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Grey", "Black", "Maroon"]
+  },
+  {
+    "id": "cl-111",
+    "title": "ফর্মাল অক্সফোর্ড শার্ট",
+    "price": 1290,
+    "discountPrice": 1050,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "প্রিমিয়াম অক্সফোর্ড ফেব্রিকের ফর্মাল শার্ট। অফিস ও মিটিংয়ের জন্য আদর্শ।",
+    "stock": 18,
+    "sizes": ["M", "L", "XL", "XXL"],
+    "colors": ["White", "Light Blue", "Pink"]
+  },
+  {
+    "id": "cl-112",
+    "title": "কার্গো প্যান্ট",
+    "price": 1550,
+    "discountPrice": 1240,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "মাল্টিপল পকেটসহ স্টাইলিশ কার্গো প্যান্ট। অ্যাডভেঞ্চার ও ক্যাজুয়াল লুকের জন্য।",
+    "stock": 13,
+    "sizes": ["30", "32", "34", "36"],
+    "colors": ["Olive", "Black", "Khaki"]
+  },
+  {
+    "id": "cl-113",
+    "title": "বেসিক ভি-নেক টি-শার্ট",
+    "price": 580,
+    "discountPrice": 460,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "সফট কটন ভি-নেক টি-শার্ট। দৈনন্দিন ব্যবহারে খুবই আরামদায়ক।",
+    "stock": 35,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Black", "Grey", "Navy"]
+  },
+  {
+    "id": "cl-114",
+    "title": "কুইল্টেড ভেস্ট জ্যাকেট",
+    "price": 1650,
+    "discountPrice": 1320,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "লাইটওয়েট কুইল্টেড ভেস্ট। লেয়ারিংয়ের জন্য পারফেক্ট এবং স্টাইলিশ।",
+    "stock": 10,
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Black", "Navy", "Olive"]
+  },
+  {
+    "id": "cl-115",
+    "title": "প্রিমিয়াম লিনেন শার্ট",
+    "price": 1390,
+    "discountPrice": 1120,
+    "categoryType": "clothing",
+    "categoryLabel": "জামাকাপড়",
+    "image": [
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "১০০% লিনেন ফেব্রিকের ব্রিদেবল শার্ট। গরমকালে পরার জন্য সবচেয়ে উপযোগী।",
+    "stock": 17,
+    "sizes": ["M", "L", "XL"],
+    "colors": ["White", "Beige", "Sky Blue"]
+  }
+]

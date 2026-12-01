@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Card Palette */
+  /* --color-cardHeader: #34B38A; */
+  --color-cardHeader: #212725;
+  --color-cardBody: #62C4A2;
+  --color-cardAccent: #134E39;
+
+  /* Core UI & Surface Palette */
+  --color-primary: #111827;
+  --color-primaryHover: #1F2937;
+  --color-surface: #F9FAFB;
+  --color-surfaceCard: #FFFFFF;
+  --color-borderLight: #E5E7EB;
+
+  /* Semantic Accents Derived From Palette */
+  --color-accentSoft: #E6F7F1;
+  --color-textMuted: #4B5563;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Hind Siliguri', sans-serif;
+  --font-heading: 'Poppins', 'Hind Siliguri', sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+  }
+}
+
+:root {
+  
+}
